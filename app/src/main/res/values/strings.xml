@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">NOCTIS</string>
+    <string name="titulo_noctis">NOCTIS</string>
+    <string name="lema_noctis">El observatorio de bolsillo</string>
+    <string name="mi_noche">Mi noche</string>
+    <string name="adaptacion_ocular">Adaptación ocular</string>
+    <string name="acerca_de">Acerca de</string>
+    <string name="descripcion_adaptacion">Configura el tiempo que necesitas para adaptar la vista a la oscuridad.</string>
+    <string name="iniciar">Iniciar</string>
+    <string name="pausar">Pausar</string>
+    <string name="temporizador_completado">¡Adaptación completada!</string>
+    <string name="mi_noche_proximamente">Panel principal de NOCTIS. En próximas fases mostrará la hora, el lugar y el índice orientativo de oscuridad.</string>
+    <string name="acerca_descripcion">NOCTIS es una aplicación de ciencia ciudadana para aprender sobre el cielo nocturno y la contaminación lumínica.</string>
+    <string name="duracion_en_home">Duración de adaptación (minutos)</string>
+    <string name="resultado_inicial">Aquí aparecerá el resultado de la adaptación ocular.</string>
+    <string name="resultado_completada">Adaptación ocular completada correctamente.</string>
+    <string name="resultado_cancelada">Adaptación ocular cancelada.</string>
+    <string name="resultado_sin_datos">No se recibió ningún resultado.</string>
+    <string name="volver">Volver a inicio</string>
+    <string name="url_proyecto">https://github.com/</string>
+</resources>

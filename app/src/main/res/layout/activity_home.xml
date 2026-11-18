@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/fondo_nocturno">
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center" android:orientation="vertical" android:padding="28dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/titulo_noctis" android:textColor="@color/dorado"
+            android:textSize="42sp" android:textStyle="bold" android:letterSpacing="0.12"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:layout_marginBottom="24dp"
+            android:text="@string/lema_noctis" android:textColor="@color/texto_claro" android:textSize="17sp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/duracion_en_home" android:textColor="@color/texto_claro"/>
+        <NumberPicker android:id="@+id/pickerDuracionHome"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/btnMiNoche" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="@string/mi_noche"/>
+        <Button android:id="@+id/btnAdaptacion" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="14dp"
+            android:text="@string/adaptacion_ocular"/>
+        <Button android:id="@+id/btnAcercaDe" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="14dp"
+            android:text="@string/acerca_de"/>
+        <TextView android:id="@+id/txtResultado" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="20dp"
+            android:gravity="center" android:text="@string/resultado_inicial"
+            android:textColor="@color/dorado" android:textSize="16sp"/>
+    </LinearLayout>
+</ScrollView>
